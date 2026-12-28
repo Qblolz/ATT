@@ -1,23 +1,26 @@
 ## Interface: 50400
-## Author: Izy (inspired by the old Party Ability Bars (PAB))
-## URL: http://www.curseforge.com/wow/addons/att
-## Contact/support @ curseforge.com/wow/addons/att
+## Author: Izy, Qblolz (Sirus Reborn adaptation)
 ## Title: Ability Team Tracker
-## Version: 25
-## Notes: Track cooldowns of your party members.
+## Version: 165-sirus-548
+## Notes: |@Version: 5@|Track cooldowns of your party members.
 ## SavedVariables: ATTDB
 ## SavedVariablesPerCharacter: ATTCharDB
+## IconTexture: Interface\AddOns\ATT\libs\icon.png
+## OptionalDeps: Blizzard_CompactRaidFrames
+## X-5.4.8-Compat: WotLK/Sirus data on 5.4.8 client
 
-libs\compat.lua
-libs\LibStub.lua
-libs\LibATTButtonFlash.xml
-libs\MSA-ATTDropDownMenu.lua
-libs\LibATTButtonGlow.lua
-libs\LibATTSimpleOptions.lua
+Compat.lua
 
-Spells\spell_lib_defaults.lua
-Spells\spell_lib_modif.lua
-Spells\spell_lib_import.lua
+Libs\embeds.xml
 
-ATT.lua
+locales\enUS.lua
+locales\ruRU.lua
+locales\zhCN.lua
+constants.lua
+Spells_Wrath\spell_lib_defaults.lua
+Spells_Wrath\spell_lib_modif.lua
+Spells_Wrath\spell_lib_import.lua
+CooldownsSync.lua
 
+ATT_Wrath.lua
+Minimap.lua
