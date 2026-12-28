@@ -8,6 +8,7 @@
 ## IconTexture: Interface\AddOns\ATT\libs\icon.png
 ## OptionalDeps: Blizzard_CompactRaidFrames
 ## X-5.4.8-Compat: WotLK/Sirus data on 5.4.8 client
+## X-Sirus-Update: https://github.com/Qblolz/ATT/tree/sirus_reborn/ATT
 
 Compat.lua
 
