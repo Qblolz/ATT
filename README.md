@@ -25,7 +25,7 @@
 - Клиент: Sirus Reborn (Interface 50400), данные WotLK 3.3.5.
 - Сохранённые переменные: `ATTDB`, `ATTCharDB`.
 
-## ?????????
+## Скриншоты
 
-![ATT ? ?????????](screenshots/att.jpg)
+![ATT — настройки](screenshots/att.jpg)
 
