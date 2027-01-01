@@ -1,4 +1,5 @@
 ## Interface: 50400
+## X-SIRUS-VERSION: 2
 ## Author: Izy, Qblolz (Sirus Reborn adaptation)
 ## Title: Ability Team Tracker
 ## Version: 165-sirus-548
